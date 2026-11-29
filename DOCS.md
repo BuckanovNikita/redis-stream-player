@@ -132,31 +132,19 @@ backend hatchling; wheel packages `src/boomrdbox`.
 
 ## Tracker
 
-Linear team `SIP`, project `redis-stream-player`; GitHub PRs deliver.
+GitHub Issues in `BuckanovNikita/redis-stream-player` hold active work; GitHub PRs deliver. Imported issues retain `SIP-NN` for historical search.
 
 - Ticket = one issue: outcome, scope, plan where needed, acceptance checklist, selected
-  verification. Feature = parent issue holding the spec, tickets as sub-issues. Blocking = Linear
-  blocked-by relation. Discussion = issue comments.
-- States: Triage, Backlog, Todo, In Progress, In Review, Done, Canceled, Duplicate. Move to In
-  Progress on start, In Review when implementation and verification are ready. Done only after the
-  PR is merged to `main` and acceptance is met; an agent finding an In Review issue with a merged
-  PR checks acceptance and moves it to Done. Record executed checks and outcomes in the issue.
+  verification. Feature = parent issue holding the spec, tickets as sub-issues. Blocking = GitHub blocked-by link where available, or a qualified issue URL. Discussion = issue comments.
+- Open stages are exactly one of `stage: Triage`, `stage: Backlog`, `stage: Todo`,
+  `stage: In Progress`, and `stage: In Review`. Set `stage: In Progress` on start and
+  `stage: In Review` when implementation and verification are ready. Close as completed only after the
+  PR is merged to `main` and acceptance is met; an agent finding an issue at `stage: In Review` with a merged
+  PR checks acceptance and closes it as completed. Record executed checks and outcomes in the issue.
 - Start dependent work only once its prerequisite is verified on the base branch; dependencies
-  still order merges. Confirm a GitHub check, branch protection or Linear automation exists
+  still order merges. Confirm a GitHub check or branch protection exists
   before relying on it. PRs are deliveries, not a request surface.
-- One readiness label and one category label per issue; labels never override blockers,
-  verification or the human merge. Use existing labels, no lowercase duplicates:
-
-| Role | Linear label | Meaning |
-|---|---|---|
-| needs-triage | `needs-triage` | Maintainer must evaluate |
-| needs-info | `needs-info` | Waiting on reporter |
-| ready-for-agent | `ready-for-agent` | Fully specified, ready for an AFK agent |
-| ready-for-human | `ready-for-human` | Needs human implementation |
-| wontfix | `wontfix` | Not actioned; set state Canceled |
-| bug | `Bug` | Something is broken |
-| enhancement (new) | `Feature` | Behavior the product lacks |
-| enhancement (existing) | `Improvement` | Existing behavior made better |
+- Map triage roles to stage labels: `needs-triage` → `stage: Triage`, `needs-info` → `stage: Backlog`, `ready-for-agent` → `stage: Todo`, and `ready-for-human` → `stage: Triage` plus the `ready-for-human` label. `wontfix` closes as not planned with the `wontfix` label. Use one category label (`bug` or `enhancement`). Readiness never overrides blockers, verification or the human merge.
 
 ## History
 

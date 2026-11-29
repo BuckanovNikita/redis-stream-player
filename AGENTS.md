@@ -110,16 +110,14 @@ Adding a module:
 
 ## Release and delivery
 
-- Issues, specs and plans live in Linear: team `SIP`, project `redis-stream-player`. Search
-  before creating. Lifecycle and labels: DOCS.md "Tracker".
+- Issues, specs and plans live in GitHub Issues in `BuckanovNikita/redis-stream-player`. Search open and closed issues before creating. Lifecycle and labels: DOCS.md "Tracker".
 - When asked for a plan, plan only; do not implement until asked.
 - Deliver via one task branch and one GitHub PR against `main` in
-  `BuckanovNikita/redis-stream-player`. Put the issue id (`SIP-NN`) in the branch name and PR
-  title; list every included issue in the PR description.
+  `BuckanovNikita/redis-stream-player`. Put the GitHub issue number in the branch name and PR
+  title; list every included issue in the PR description. Use `Closes #123` in the PR body for each local issue it completes.
 - Agents commit, push the task branch and open the PR; humans merge. Never push `main` and never
   deliver by merging locally.
-- This repository is public and Linear is private: cite issues by `SIP-NN` only; never paste
-  Linear URLs, issue text or comments into commits, PRs or files. Put the PR link in the issue.
+- This repository and its issues are public. Review formerly private Linear material before posting it. Imported issues retain `SIP-NN` for historical search. Put the PR link in the GitHub issue.
 - Use SSH remotes (`git@github.com:<org>/<repo>.git`).
 - Checks above pass on the branch before the PR is marked ready for review.
 - The required independent review (see Working agreement) comes from someone who did not write
