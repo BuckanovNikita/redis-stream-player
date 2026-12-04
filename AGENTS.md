@@ -110,10 +110,10 @@ Adding a module:
 
 ## Release and delivery
 
-- Issues, specs and plans live in GitHub Issues in `BuckanovNikita/redis-stream-player`. Search open and closed issues before creating. Lifecycle and labels: DOCS.md "Tracker".
+- Issues, specs and plans live in GitHub Issues in `sv-vibe/redis-stream-player`. Search open and closed issues before creating. Lifecycle and labels: DOCS.md "Tracker".
 - When asked for a plan, plan only; do not implement until asked.
 - Deliver via one task branch and one GitHub PR against `main` in
-  `BuckanovNikita/redis-stream-player`. Put the GitHub issue number in the branch name and PR
+  `sv-vibe/redis-stream-player`. Put the GitHub issue number in the branch name and PR
   title; list every included issue in the PR description. Use `Closes #123` in the PR body for each local issue it completes.
 - Agents commit, push the task branch and open the PR; humans merge. Never push `main` and never
   deliver by merging locally.

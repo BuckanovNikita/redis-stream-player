@@ -132,7 +132,7 @@ backend hatchling; wheel packages `src/boomrdbox`.
 
 ## Tracker
 
-GitHub Issues in `BuckanovNikita/redis-stream-player` hold active work; GitHub PRs deliver. Imported issues retain `SIP-NN` for historical search.
+GitHub Issues in `sv-vibe/redis-stream-player` hold active work; GitHub PRs deliver. Imported issues retain `SIP-NN` for historical search.
 
 - Ticket = one issue: outcome, scope, plan where needed, acceptance checklist, selected
   verification. Feature = parent issue holding the spec, tickets as sub-issues. Blocking = GitHub blocked-by link where available, or a qualified issue URL. Discussion = issue comments.
